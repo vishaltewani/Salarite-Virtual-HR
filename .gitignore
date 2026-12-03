@@ -18,3 +18,5 @@ backend/*.py[cod]
 
 # IDE
 .vscode/
+_pycache_/
+*.py[cod]
